@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+    <title>Chat IFRN</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>CHAT IFRN</h1>
+
+    </header>
+
+    <section id="login_area">
+
+        <h2>Login</h2>
+
+        <form>
+
+            <label>Usuário</label>
+
+            <input
+                type="text"
+                id="id_login">
+
+            <label>Senha</label>
+
+            <input
+                type="password"
+                id="id_senha">
+
+            <input
+                type="submit"
+                value="Entrar"
+                id="id_entrar">
+
+        </form>
+
+        <p id="id_msg_login"></p>
+
+    </section>
+
+    <section id="chat_area">
+
+        <div id="usuarios">
+
+            <h3>Conversas</h3>
+
+            <button
+                class="chat_btn"
+                onclick="abrirChat('Helissa')">
+                Helissa
+            </button>
+
+            <button
+                class="chat_btn"
+                onclick="abrirChat('Tamyres')" >
+                Tamyres
+            </button>
+
+        </div>
+
+        <div id="chat">
+
+            <h3 id="nome_chat">
+            Selecione um chat
+            </h3>
+
+            <div id="mensagens"></div>
+
+            <form>
+
+                <input
+                    type="text"
+                    id="id_texto"
+                    placeholder="Digite uma mensagem"
+                >
+
+                <input
+                    type="submit"
+                    value="Enviar"
+                    id="id_enviar"
+                >
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>IFRN Campus Santa Cruz</p>
+        <p>Trabalho de Programação para Internet</p>
+        <p>Prof. Marcelo Figueiredo Barbosa Júnior</p>
+        <p>Tecnologias: HTML, CSS e JavaScript</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
